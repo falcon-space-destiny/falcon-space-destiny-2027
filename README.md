@@ -1,34 +1,30 @@
 # Falcon Space: Destiny 2027
 
-Falcon Space: Destiny 2027 é um jogo 2D espacial. Uma experiência única que promete uma nova era para jogos 2D.
+🦅 **Falcon Space: Destiny 2027** é um jogo **2D espacial de guerra** — uma experiência única que promete uma nova era para os jogos 2D.
 
-**Lançamento:** em breve
+🦅 **Falcon Space: Destiny 2027** is a **2D space war game** — a unique experience promising a new era for 2D games.
 
-**Preço:** R$ 19,90
+## Status
 
-**Instagram:** https://www.instagram.com/falcon_space_destiny/
+- **Lançamento / Release:** em breve na Google Play / coming soon to Google Play (sem data anunciada / no date announced yet)
+- **Preço / Price:** preço único, sem compras embutidas por enquanto / one-time price, no in-app purchases for now
+  - Brasil: R$ 19,90
+  - International: US$ 19.90
 
-## Atualização — 19/12/2026
+## Acompanhe / Follow
 
-A frota está se formando. Falcon Space: Destiny 2027 é um jogo 2D espacial: uma experiência única que promete uma nova era para jogos 2D.
+- Instagram: https://www.instagram.com/falcon_space_destiny/
+- YouTube: https://www.youtube.com/@FalconSpaceDestiny
+- TikTok: https://www.tiktok.com/@falcon_space_destiny
 
-**Lançamento:** em breve
-
-**Preço:** R$ 19,90
-
-**Instagram:** https://www.instagram.com/falcon_space_destiny/
-
-## Nota — 19/12/2026
-
-O canal do YouTube @FalconSpaceDestiny está no ar com Shorts de guerra espacial:
-
+Shorts de guerra espacial / Space war Shorts:
 - https://youtube.com/shorts/WITaNLplZ2U
 - https://youtube.com/shorts/FBIA5DiYZE8
 
-Falcon Space: Destiny 2027 é um jogo 2D espacial de guerra.
+## Atualização — 20/12/2026 / Update — Dec 20, 2026
 
-**Lançamento:** em breve
+A frota está se formando. / The fleet is forming.
 
-**Preço:** R$ 19,90
+Falcon Space: Destiny 2027 é um jogo 2D espacial de guerra, com lançamento em breve na Google Play: R$ 19,90 no Brasil e US$ 19,90 no exterior, preço único e sem compras embutidas por enquanto.
 
-**Instagram:** https://www.instagram.com/falcon_space_destiny/
+Falcon Space: Destiny 2027 is a 2D space war game, coming soon to Google Play: R$ 19.90 in Brazil and US$ 19.90 internationally, one-time price with no in-app purchases for now.
