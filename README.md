@@ -28,3 +28,9 @@ A frota está se formando. / The fleet is forming.
 Falcon Space: Destiny 2027 é um jogo 2D espacial de guerra, com lançamento em breve na Google Play: R$ 19,90 no Brasil e US$ 19,90 no exterior, preço único e sem compras embutidas por enquanto.
 
 Falcon Space: Destiny 2027 is a 2D space war game, coming soon to Google Play: R$ 19.90 in Brazil and US$ 19.90 internationally, one-time price with no in-app purchases for now.
+
+## Atualização — 20/12/2026 / Update — Dec 20, 2026
+
+PT: A frota segue em patrulha. Falcon Space: Destiny 2027 é um jogo 2D espacial de guerra, em breve na Google Play por R$ 19,90 — preço único, sem compras embutidas. Acompanhe: Instagram https://www.instagram.com/falcon_space_destiny/ • YouTube https://www.youtube.com/@FalconSpaceDestiny • TikTok https://www.tiktok.com/@falcon_space_destiny
+
+EN: The fleet is on patrol. Falcon Space: Destiny 2027 is a serious 2D space war game, coming soon to Google Play for US$19.90 — one price, no in-app purchases. Follow along: Instagram https://www.instagram.com/falcon_space_destiny/ • YouTube https://www.youtube.com/@FalconSpaceDestiny • TikTok https://www.tiktok.com/@falcon_space_destiny
